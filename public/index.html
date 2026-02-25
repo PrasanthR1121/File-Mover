@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>File Mover</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🎵 File Mover</h2>
+
+    <form id="uploadForm">
+        <input type="file" name="file" accept=".csv,.xlsx,.xls" required />
+        <button type="submit" id="uploadBtn">Move Files</button>
+    </form>
+
+    <div class="spinner" id="spinner">
+        <div class="loader"></div>
+        <p>Processing...</p>
+    </div>
+</div>
+
+<div class="popup" id="popup"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

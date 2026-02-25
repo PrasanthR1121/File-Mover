@@ -1,0 +1,13 @@
+{
+  "server": {
+    "port": 3000
+  },
+  "paths": {
+    "uploadDir": "uploads",
+    "defaultMoveLocation": "",
+    "logFile": "logs/file_movement.log"
+  },
+  "limits": {
+    "maxFileSizeMB": 5
+  }
+}
